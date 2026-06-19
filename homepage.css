@@ -1,0 +1,157 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ 
+body {
+background: linear-gradient(to right, #000, #0a0a2a);
+color: white;
+font-family: Arial, sans-serif;
+margin: 0;
+}
+
+
+
+.hero {
+padding: 50px;
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+}
+
+.services-grid {
+display: flex;
+justify-content: space-around;
+padding: 50px;
+gap: 20px;
+}
+
+.service-card {
+background: rgba(255, 255, 255, 0.1);
+border-radius: 40px;
+padding: 10px;
+text-align: center;
+font-family: 'Times New Roman', Times, serif;
+width: 30%;
+}
+
+.service-card img {
+width: 100%;
+border-radius: 30px;
+}
+
+  @media (max-width: 900px) {
+.gallery-grid {
+grid-template-columns: 1fr;
+}
+.card-left, .card-center, .card-right {
+transform: none;
+height: 300px;
+}
+.main-title { font-size: 2.8rem; }
+.sub-title { font-size: 2.3rem; }
+.promo-text { font-size: 2rem; }
+.contact-bar {
+flex-direction: wrap;
+gap: 15px;
+}
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+
+/* Container */
+.nav-container {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 25px;
+}
+
+/* Toggle Buttons Base */
+.menu-toggle {
+width: 50px;
+height: 50px;
+border-radius: 50%;
+border: none;
+cursor: pointer;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+transition: transform 0.2s ease;
+}
+
+.menu-toggle:hover {
+transform: scale(1.05);
+}
+
+/* Open Button (Hamburger) */
+.open-btn {
+background: #ffffff;
+}
+
+.open-btn span {
+display: block;
+width: 22px;
+height: 3px;
+background: #333333;
+margin: 2px 0;
+border-radius: 2px;
+}
+
+/* Close Button (X) */
+.close-btn {
+background: #312d2e;
+color: #ffffff;
+font-size: 24px;
+font-weight: bold;
+}
+
+/* Navigation Bar */
+.nav-bar {
+background: #ffffff;
+padding: 10px 30px;
+border-radius: 50px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+/* Navigation Links Layout */
+.nav-links {
+display: flex;
+list-style: none;
+align-items: center;
+gap: 15px;
+}
+
+.nav-links li a {
+text-decoration: none;
+color: #444444;
+font-size: 14px;
+font-weight: 600;
+letter-spacing: 1px;
+padding: 12px 24px;
+display: block;
+border-radius: 40px;
+transition: all 0.3s ease;
+}
+
+/* Hover State */
+.nav-links li a:hover {
+color: #070606;
+}
+
+/* Active State (The Pink Pill Accent) */
+.nav-links li a.active {
+background: #3d3739;
+color: #ffffff;
+box-shadow: 0 4px 15px rgba(22, 20, 21, 0.4);
+}

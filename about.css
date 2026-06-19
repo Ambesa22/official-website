@@ -1,0 +1,236 @@
+body {
+background:linear-gradient( #130c22, #a3a3ab);
+color: #ffffff;
+font-family:'Times New Roman', Times, serif;
+margin: 0;
+}
+
+.hero {
+background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnENOXhx_jZ1xdSkY0M5LzBGJACwv9fWPCSw&s'); 
+background-size: cover;
+height: 400px;
+display: flex;
+align-items: center;
+position: relative;
+}
+
+.overlay h1 {
+font-size: 4rem;
+padding-left: 50px;
+line-height: 0.9;
+}
+
+.content-wrapper {
+display: flex;
+padding: 50px;
+gap: 100px;
+}
+
+.column-left, .column-right {
+flex: 1;
+}
+
+h2 {
+font-size: 1.5rem;
+margin-bottom: 20px;
+}
+
+ul {
+list-style-type: disc;
+padding-left: 20px;
+}
+
+li {
+margin-bottom: 10px;
+line-height: 1.6;
+}
+
+.value-item h3 {
+margin-top: 30px;
+}
+
+.value-item p {
+color: #cccccc;
+line-height: 1.5;
+}
+
+hr {
+border: none;
+border-top: 1px solid #555;
+margin: 40px 0;
+}
+@media (max-width: 768px) {
+.content-wrapper {
+flex-direction: column;
+}
+}
+.slide-btn {
+  position: relative;
+  padding: 12px 30px;
+  font-size: 18px;
+  color: #fcfcfd; /* Primary color */
+  background: transparent;
+  border: 2px solid #f9fafb;
+  cursor: pointer;
+  overflow: hidden; /* Important for hiding the sliding layer */
+  transition: color 0.4s ease;
+  z-index: 1;
+}
+
+/* The sliding layer */
+.slide-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%; 
+  width: 100%;
+  height: 100%;
+  background: #44474e;
+  transition: all 0.4s ease;
+  z-index: -1; /* Behind the text */
+}
+
+/* Hover state: slide the background in */
+.slide-btn:hover::before {
+  left: 0;
+}
+
+/* Hover state: change text color for contrast */
+.slide-btn:hover {
+  color: #fff;
+}
+
+body.about2 {
+background-color:radial-gradient(circle, #e2e2e3, #222144);
+color: white;
+font-family:'Times New Roman', Times, serif;
+margin: 0;
+}
+
+.brochure-container {
+width: 100%;
+max-width: 1200px;
+margin: auto;
+}
+
+.page {
+display: flex;
+gap: 40px;
+padding: 50px;
+}
+
+.column {
+flex: 1;
+}
+
+h2 {
+color: #fff;
+border-bottom: 1px solid #555;
+padding-bottom: 10px;
+font-size: 1.2rem;
+}
+
+.rect-img {
+width: 100%;
+border-radius: 15px;
+margin-top: 20px;
+}
+
+/* The Angled Effect at the Bottom */
+.bottom-page {
+position: relative;
+overflow: hidden;
+min-height: 600px;
+}
+
+
+
+/* Container */
+.nav-container {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 25px;
+}
+
+/* Toggle Buttons Base */
+.menu-toggle {
+width: 50px;
+height: 50px;
+border-radius: 50%;
+border: none;
+cursor: pointer;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+transition: transform 0.2s ease;
+}
+
+.menu-toggle:hover {
+transform: scale(1.05);
+}
+
+/* Open Button (Hamburger) */
+.open-btn {
+background: #ffffff;
+}
+
+.open-btn span {
+display: block;
+width: 22px;
+height: 3px;
+background: #333333;
+margin: 2px 0;
+border-radius: 2px;
+}
+
+/* Close Button (X) */
+.close-btn {
+background: #312d2e;
+color: #ffffff;
+font-size: 24px;
+font-weight: bold;
+}
+
+/* Navigation Bar */
+.nav-bar {
+background: #07031f;
+padding: 10px 20px;
+border-radius: 50px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navigation Links Layout */
+.nav-links {
+display: flex;
+list-style: none;
+align-items: center;
+gap: 15px;
+}
+
+.nav-links li a {
+text-decoration: none;
+color: #f8efef;
+font-size: 14px;
+font-weight: 600;
+letter-spacing: 1px;
+padding: 12px 24px;
+display: block;
+border-radius: 40px;
+transition: all 0.3s ease;
+}
+
+/* Hover State */
+.nav-links li a:hover {
+color: #070606;
+}
+
+/* Active State (The Pink Pill Accent) */
+.nav-links li a.active {
+background: #3d3739;
+color: #ffffff;
+box-shadow: 0 4px 15px rgba(22, 20, 21, 0.4);
+}

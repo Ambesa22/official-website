@@ -1,0 +1,228 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+background:linear-gradient( #faf9f9, #121212);
+color: #ffffff;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+}
+
+/* Layout Container */
+.contact-container {
+display: flex;
+width: 100%;
+max-width: 1000px;
+gap: 10%;
+align-items: center;
+}
+
+/* Left Side - Form Styles */
+.contact-form {
+flex: 1;
+display: flex;
+flex-direction: column;
+gap: 35px;
+}
+
+.input-group {
+width: 100%;
+}
+
+.contact-form input,
+.contact-form textarea {
+width: 100%;
+background: transparent;
+border: none;
+border-bottom: 1px solid #faf8f8;
+padding: 12px 0;
+color: #ffffff;
+font-size: 16px;
+outline: none;
+transition: border-color 0.3s ease;
+}
+
+.contact-form textarea {
+resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+border-bottom-color: #ffffff;
+}
+
+/* Button Styles */
+.submit-btn {
+background-color: #ffffff;
+color: #000000;
+border: none;
+padding: 18px 0;
+font-size: 14px;
+font-weight: 600;
+letter-spacing: 1px;
+cursor: pointer;
+width: 70%;
+max-width: 280px;
+text-align: center;
+transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+background-color: #f8f6f6;
+}
+
+/* Right Side - Typography & Layout */
+.contact-info {
+flex: 1;
+display: flex;
+flex-direction: column;
+gap: 40px;
+}
+
+.contact-info h1 {
+font-family: 'Georgia', serif;
+font-size: 72px;
+font-weight: 400;
+line-height: 1.1;
+letter-spacing: -1px;
+}
+
+.contact-info .line {
+font-weight: 300;
+margin-right: 10px;
+}
+
+.contact-info .description {
+color: #f9f8f8;
+font-size: 15px;
+line-height: 1.6;
+max-width: 340px;
+}
+
+/* Responsive Design for Mobile Devices */
+@media (max-width: 768px) {
+.contact-container {
+flex-direction: column-reverse;
+gap: 60px;
+}
+
+.contact-info h1 {
+font-size: 50px;
+}
+
+.submit-btn {
+width: 100%;
+max-width: none;
+}
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+
+/* Container */
+.nav-container {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 25px;
+}
+
+/* Toggle Buttons Base */
+.menu-toggle {
+width: 50px;
+height: 50px;
+border-radius: 50%;
+border: none;
+cursor: pointer;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+transition: transform 0.2s ease;
+}
+
+.menu-toggle:hover {
+transform: scale(1.05);
+}
+
+/* Open Button (Hamburger) */
+.open-btn {
+background: #ffffff;
+}
+
+.open-btn span {
+display: block;
+width: 22px;
+height: 3px;
+background: #333333;
+margin: 2px 0;
+border-radius: 2px;
+}
+
+/* Close Button (X) */
+.close-btn {
+background: #312d2e;
+color: #ffffff;
+font-size: 24px;
+font-weight: bold;
+}
+
+/* Navigation Bar */
+.nav-bar {
+background: #ffffff;
+position: absolute;
+top: 0;
+left: 0;
+width: 1490px;
+display: flex;
+justify-content: center;
+z-index: 1000;
+padding: 10px 30px;
+border-radius: 50px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+/* Navigation Links Layout */
+.nav-links {
+display: flex;
+list-style: none;
+align-items: center;
+gap: 15px;
+}
+
+.nav-links li a {
+text-decoration: none;
+color: #444444;
+font-size: 14px;
+font-weight: 600;
+letter-spacing: 1px;
+padding: 12px 24px;
+display: block;
+border-radius: 40px;
+transition: all 0.3s ease;
+}
+
+/* Hover State */
+.nav-links li a:hover {
+color: #070606;
+}
+
+/* Active State (The Pink Pill Accent) */
+.nav-links li a.active {
+background: #3d3739;
+color: #ffffff;
+box-shadow: 0 4px 15px rgba(22, 20, 21, 0.4);
+}
